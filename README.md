@@ -19,6 +19,21 @@ El banco guarda sus transacciones en ficheros JSON sin analizarlas, revisa el fr
 5. Prueba de concepto de IA generativa: generador de consultas SQL.
 6. Dashboard en Power BI.
 
+## Dashboard en Power BI
+Datos de septiembre de 2025.
+
+### Resumen ejecutivo
+![Resumen ejecutivo](dashboard/img/01_resumen.png)
+
+### Patrones del fraude
+![Patrones del fraude](dashboard/img/02_patronesfraude.png)
+
+### Alarma y flujo del dinero
+![Alarma y flujo del dinero](dashboard/img/03_flujodinero.png)
+
+### Propuesta de mejora: alarma entrenada
+![Propuesta de mejora: alarma entrenada](dashboard/img/04_propuestamejora.png)
+
 ## Resultados
 Conjunto de test: 1.272.504 transacciones.
 
@@ -47,6 +62,7 @@ Proyecto en equipo con Alexandra Aranguren y Juan Pablo Hernández.
 ```
 sql/           creación de la base de datos y KPIs
 notebooks/     eda/ · modelos/ · ia_generativa/
+dashboard/     capturas del informe de Power BI
 docs/          memoria y esquema relacional
 data/          descripción de los datos (sin datos)
 ```
