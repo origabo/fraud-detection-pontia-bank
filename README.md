@@ -52,7 +52,7 @@ Conjunto de test: 1.272.504 transacciones.
 - Modelos de regresión logística y red neuronal MLP dual.
 - Dashboard en Power BI.
 
-Proyecto en equipo con Alexandra Aranguren y Juan Pablo Hernández.
+Proyecto en equipo con Alexandra Aranguren y [Juan Pablo Hernández](https://github.com/JuanPHer).
 
 ## Limitaciones
 - Detección a posteriori: usa balances posteriores a la transacción.
